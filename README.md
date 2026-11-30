@@ -1,5 +1,7 @@
 # student-signal
 
+> Part of the project page [De Uitnodigingsregel](https://github.com/cedanl/uitnodigingsregel-overzicht).
+
 Domain library for student dropout prediction. Prepares student data, trains sklearn-compatible models, and ranks students by predicted dropout probability using the invitation rule methodology (Eegdeman, 2022).
 
 ## Installation
